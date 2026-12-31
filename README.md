@@ -2,7 +2,7 @@
 
 **ANS navigates to your destination automatically, avoiding other vessels along the way.**
 
-[ANS website](https://yhmtmt.github.io/ans/?lang=en) · [Inquiries and technical consulting](https://yhmtmt.github.io/ans/?lang=en#contact) · [日本語](READM-jp.md)
+[ANS website](https://yhmtmt.github.io/ans/?lang=en) · [Inquiries and technical consulting](https://yhmtmt.github.io/ans/?lang=en#contact) · [日本語](README-jp.md)
 
 ANS uses marine radar and AIS to predict where nearby vessels are heading. It controls steering and throttle, changing course or slowing down to let another vessel pass when needed.
 
